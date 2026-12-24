@@ -17,7 +17,7 @@
 <body>
 <main>
   <h1>MobiShop — Privacy Policy</h1>
-  <p class="muted">Last updated: 20 October 2026</p>
+  <p class="muted">Last updated: 24 December 2026</p>
 
   <div class="card">
     <p>MobiShop ("the app") is a point-of-sale and shop management app for mobile phone shops.
@@ -25,17 +25,21 @@
 
     <h2>The short version</h2>
     <p><strong>Your shop's data stays on your phone</strong> unless you yourself create a MobiShop cloud account
-       (part of MobiShop Premium) — see "Cloud account" below. The app works offline. We (the developer) do not sell or
+       (part of MobiShop Premium), make a backup somewhere else, or your phone's own backup to your Google account is
+       on — see "Cloud account", "Backups" and "Android's own backup" below. The app works offline. We (the developer) do not sell or
        share your data, do not use it for anything except running the features you turn on, and the app contains no
        advertising or analytics.</p>
 
     <h2>Information you enter</h2>
     <p>Products, prices, bills, quotations, repair jobs, expenses, staff members, and your customers' names, phone numbers,
        addresses, udhaar (credit) balances and instalments are stored in the app's private storage on your device.
-       Without a cloud account this information is never sent to us or to any server.</p>
-    <p>When you buy a used phone or take one in exchange, you can record the seller's name, CNIC number and phone number,
-       and take a photo of the CNIC. When you take a phone in for repair, you can take a photo of it. These records and
-       photos are also stored only on your device (and inside any backup you make yourself). They are your shop's
+       Without a cloud account this information is never sent to us; it leaves your phone only in the backups
+       described below.</p>
+    <p>When you buy a used phone or take one in exchange, you can record the seller's name, CNIC number and phone
+       number, and, when you buy it, take photos of the CNIC, the seller and the phone. All of these photos are
+       optional. When you take a phone in for repair, you can take a photo of it. These records and photos are stored
+       on your device, and copied only into the backups and the cloud account described below, if you use them. On
+       your device, CNIC numbers and the photos of the CNIC and the seller are kept encrypted. They are your shop's
        records: please keep them safe, and tell the people concerned why you are recording them.</p>
 
     <h2>Login details</h2>
@@ -53,7 +57,8 @@
           so you can watch the shop from your own phone.</li>
       <li><strong>"One shop on several phones" (only if you turn sync on):</strong> the shop's records — products, bills,
           customers' names and phone numbers, udhaar, suppliers, repairs, expenses, used-phone sellers' names, CNIC and
-          phone numbers, and staff names and PINs — so that all the shop's phones show the same data. Photos are not
+          phone numbers, and staff names and PINs — so that all the shop's phones show the same data. (CNIC numbers
+          are stored there readable to your account, not in the encrypted form used on the device.) Photos are not
           uploaded.</li>
     </ul>
     <p>This data is sent over an encrypted connection, is stored under your account only, and can be read only by
@@ -65,23 +70,36 @@
 
     <h2>Backups</h2>
     <p>When you choose "Create backup", the app writes a backup file to the location you pick (for example
-       your phone storage, a memory card or your own Google Drive). You control that file; we never receive it.</p>
+       your phone storage, a memory card or your own Google Drive). If you choose a folder for the daily backup, it
+       writes one there each day. You control these files; we never receive them.</p>
+    <p>A backup contains everything in the shop: customers, bills, used-phone sellers' names and CNIC numbers, and the
+       photos. In Settings → "Backup password" you can protect your backups with a password: new backups are then
+       encrypted and open only with it. The app does not store the password itself, and we do not know it: if you
+       forget it, nobody can open those backups, including us. <strong>Without a password, anyone who gets the
+       file can read it</strong>, CNIC numbers and photos included. Backups made before you set a password, or by an
+       older version of the app, stay as they were; delete them if you no longer need them.</p>
 
     <h2>Google Drive backup (optional)</h2>
     <p>If you turn on "Google Drive backup" in the app's settings, the app uploads a backup file of your shop's data
        to <em>your own</em> Google Drive once a day, over an encrypted connection. The app asks only for permission to
-       manage the backup files it creates itself; it cannot see anything else in your Drive. We never receive these
-       files. You can turn the feature off at any time and delete the files from your Drive.</p>
+       manage the backup files it creates itself; it cannot see anything else in your Drive. It keeps the newest seven
+       of them. These files have the same contents as any other backup, photos included, and are protected by your
+       backup password if you set one. We never receive these files. You can turn the feature off at any time and delete the files from your Drive.</p>
 
     <h2>Android's own backup</h2>
-    <p>If backup is turned on in your phone's settings, Android may keep an encrypted copy of the app's data in
+    <p>If backup is turned on in your phone's settings, Android may keep a copy of the app's data in
        <em>your own</em> Google account, so it can be restored when you reinstall the app or move to a new phone.
-       That copy belongs to you and is handled by Google under your Google account; we cannot access it.</p>
+       That copy contains the shop's records and settings, and also the key that opens the CNIC numbers, so that they
+       can be read on the new phone. The photos are not in it; they are copied only when Android moves your data
+       directly from one phone to another. Your MobiShop backup password does not apply to this copy. It belongs to
+       you and is stored and protected by Google under your Google account; we cannot access it. You can turn it off
+       in your phone's settings.</p>
 
     <h2>Permissions the app uses</h2>
     <ul>
-      <li><strong>Camera</strong> — to scan barcodes, and to take the photos you choose to take (a seller's CNIC, a phone
-          handed in for repair). The photos are saved only inside the app on your device; nothing is sent anywhere.</li>
+      <li><strong>Camera</strong> — to scan barcodes, and to take the photos you choose to take (a used phone, its
+          seller and their CNIC, a phone handed in for repair). The photos are saved inside the app on
+          your device, and copied only into the backups described above.</li>
       <li><strong>Bluetooth (nearby devices)</strong> — only to send receipts to the receipt printer you select.</li>
       <li><strong>Internet</strong> — only to buy or restore MobiShop Pro / Premium through Google Play, for the optional
           Google Drive backup, and for the optional cloud account.</li>
@@ -102,7 +120,8 @@
 
     <h2>Deleting your data</h2>
     <p>All data on the phone is deleted when you uninstall the app or clear its data in your phone's settings. Backup
-       files you created stay wherever you saved them until you delete them. Cloud data is deleted as described under
+       files you created stay wherever you saved them until you delete them, and Android's own backup stays in your
+       Google account until you delete it there. Cloud data is deleted as described under
        "Cloud account".</p>
 
     <h2>Changes to this policy</h2>
